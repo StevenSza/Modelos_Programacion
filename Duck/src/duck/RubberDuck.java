@@ -11,7 +11,7 @@ import quack.QuackBehavior;
  *
  * @author Estudiantes
  */
-public class RubberDuck {
+public class RubberDuck extends Duck{
     FlyBehavior flybehavior;
     QuackBehavior quackbehavior;
 
@@ -19,5 +19,9 @@ public class RubberDuck {
         this.flybehavior = flybehavior;
         this.quackbehavior = quackbehavior;
     }
+
+    @Override
+    public void display() {
+        System.out.println("Soy un RubberDuck"); }
     
 }

@@ -11,7 +11,7 @@ import quack.QuackBehavior;
  *
  * @author Estudiantes
  */
-public class RedHeadDuck {
+public class RedHeadDuck extends Duck {
     FlyBehavior flybehavior;
     QuackBehavior quackbehavior;
 
@@ -19,6 +19,10 @@ public class RedHeadDuck {
         this.flybehavior = flybehavior;
         this.quackbehavior = quackbehavior;
     }
+
+    @Override
+    public void display() {
+        System.out.println("Soy un RedHeadDuck");  }
     
 
 }
